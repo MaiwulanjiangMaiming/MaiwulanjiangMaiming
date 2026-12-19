@@ -24,9 +24,9 @@ GRI treats my GitHub contribution calendar as an MRI image and reconstructs it o
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MaiwulanjiangMaiming/MaiwulanjiangMaiming/gri-output/gri-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MaiwulanjiangMaiming/MaiwulanjiangMaiming/gri-output/gri-light.svg">
-    <img alt="MRI-style reconstruction of my GitHub contributions as k-space fills" src="https://raw.githubusercontent.com/MaiwulanjiangMaiming/MaiwulanjiangMaiming/gri-output/gri-dark.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MaiwulanjiangMaiming/MaiwulanjiangMaiming/refs/heads/gri-output/gri-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MaiwulanjiangMaiming/MaiwulanjiangMaiming/refs/heads/gri-output/gri-light.svg">
+    <img alt="MRI-style reconstruction of my GitHub contributions as k-space fills" src="https://raw.githubusercontent.com/MaiwulanjiangMaiming/MaiwulanjiangMaiming/refs/heads/gri-output/gri-dark.svg">
   </picture>
 </p>
 
