@@ -32,6 +32,10 @@ GRI treats my GitHub contribution calendar as an MRI image and reconstructs it o
 
 [Source code](https://github.com/MaiwulanjiangMaiming/GRI-contribution-graph) · [Live demo](https://maiwulanjiangmaiming.github.io/GRI-contribution-graph/)
 
+<p align="right">
+  <img src="https://komarev.com/ghpvc/?username=MaiwulanjiangMaiming&amp;label=Profile%20Views&amp;color=blue&amp;style=flat" alt="Profile Views" />
+</p>
+
 <!-- 
   ┌─────────────────────────────────────────────────────────────────────┐
   │  🔒  SECRET MENU — wait, you actually viewed the source?! Respect. 🫡 │
