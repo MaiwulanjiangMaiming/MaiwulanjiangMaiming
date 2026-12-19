@@ -18,7 +18,7 @@ I've been a little thrown by how quickly AI has gotten this good. Some days I fe
   <img src="https://streak-stats.demolab.com?user=MaiwulanjiangMaiming&theme=dark&hide_border=true&height=120" alt="GitHub Streak" />
 </p>
 
-## GitHub Resonance Imaging (GRI 2.0)
+## GitHub Resonance Imaging (GRI)
 
 GRI treats my GitHub contribution calendar as an MRI image and reconstructs it one k-space line at a time.
 
@@ -30,7 +30,7 @@ GRI treats my GitHub contribution calendar as an MRI image and reconstructs it o
   </picture>
 </p>
 
-[Source code](https://github.com/MaiwulanjiangMaiming/GRI-contribution-graph) · [Live demo](https://maiwulanjiangmaiming.github.io/pages/gri-demo.html)
+[Source code](https://github.com/MaiwulanjiangMaiming/GRI-contribution-graph) · [Live demo](https://maiwulanjiangmaiming.github.io/GRI-contribution-graph/)
 
 <!-- 
   ┌─────────────────────────────────────────────────────────────────────┐
