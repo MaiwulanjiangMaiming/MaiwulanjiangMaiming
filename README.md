@@ -18,15 +18,15 @@ I've been a little thrown by how quickly AI has gotten this good. Some days I fe
   <img src="https://streak-stats.demolab.com?user=MaiwulanjiangMaiming&theme=dark&hide_border=true&height=120" alt="GitHub Streak" />
 </p>
 
-## GitHub Resonance Imaging (GRI)
+## GitHub Resonance Imaging (GRI 2.0)
 
-GRI turns my GitHub contribution graph into an MRI animation.
+GRI treats my GitHub contribution calendar as an MRI image and reconstructs it one k-space line at a time.
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MaiwulanjiangMaiming/MaiwulanjiangMaiming/gri-output/gri-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MaiwulanjiangMaiming/MaiwulanjiangMaiming/gri-output/gri-light.svg">
-    <img alt="GitHub Resonance Imaging — MRI scan of my contribution graph" src="https://raw.githubusercontent.com/MaiwulanjiangMaiming/MaiwulanjiangMaiming/gri-output/gri-dark.svg">
+    <img alt="MRI-style reconstruction of my GitHub contributions as k-space fills" src="https://raw.githubusercontent.com/MaiwulanjiangMaiming/MaiwulanjiangMaiming/gri-output/gri-dark.svg">
   </picture>
 </p>
 
