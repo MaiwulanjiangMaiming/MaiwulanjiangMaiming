@@ -2,9 +2,7 @@
 
 I work on MRI and build tools for research. I like solving inverse problems, especially in image reconstruction.
 
-I've been a little thrown by how quickly AI has gotten this good. Some days I feel less sure of what I'm good at. I'm still getting used to it, and I try to give myself time to think things through.
-
-[Personal website and interactive MRI animations](https://maiwulanjiangmaiming.github.io/)
+AI has gotten pretty good at things I spent years learning. Some days that makes me second-guess myself. I'm trying to give myself a little time to think before I ask it.
 
 ## What I'm Working On
 
@@ -20,7 +18,9 @@ I've been a little thrown by how quickly AI has gotten this good. Some days I fe
 
 ## GitHub Resonance Imaging (GRI)
 
-I put my GitHub contributions through an MRI scanner and reconstruct the image one k-space line at a time. The live demo starts with a sample scan, and you can try it with your own GitHub calendar.
+I put my GitHub contributions through an MRI scanner. For once, the subject held still.
+
+You can watch the image come together one k-space line at a time, or try it with your own calendar in the live demo.
 
 <p align="center">
   <picture>
